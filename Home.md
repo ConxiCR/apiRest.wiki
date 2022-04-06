@@ -1,1 +1,13 @@
-Welcome to the apiRest wiki!
+Aplicación para registrar una base de datos para poder consultar, borrar, modificar.
+Utilizaremos express, mongodb, TDD con jest
+
+### 1. Estructura aplicación [video #1](https://www.youtube.com/watch?v=of-c7lV0i6g)
+
+### 2. Módelo para guardar viajes [video #2](https://www.youtube.com/watch?v=CvO-JHjcwoM&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=2)
+
+### 3. Test y primera ruta [video #3](https://www.youtube.com/watch?v=xJzeYvelDqo&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=2)
+
+### Errores: ###
+
+
+### Soluciones: ###
