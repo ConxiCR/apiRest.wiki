@@ -12,6 +12,7 @@ Revisar [readme page](README.md)
 3. Test y primera ruta [video #3](https://www.youtube.com/watch?v=xJzeYvelDqo&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=2)
 
 4. TDD con Jest y desarrollo de la ruta POST [video #4](https://www.youtube.com/watch?v=xfHdFZj5C0k&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=6)
+5. TDD con Jest y desarrollo de la ruta PUT para actualizar [video #5](https://www.youtube.com/watch?v=uR1XvEqBpJc&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=5)
 
 
 
