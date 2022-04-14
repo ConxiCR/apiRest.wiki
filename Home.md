@@ -13,7 +13,7 @@ Revisar [readme page](README.md)
 
 4. TDD con Jest y desarrollo de la ruta POST [video #4](https://www.youtube.com/watch?v=xfHdFZj5C0k&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=6)
 5. TDD con Jest y desarrollo de la ruta PUT para actualizar [video #5](https://www.youtube.com/watch?v=uR1XvEqBpJc&list=PLs4YDKCLLrp-44HNv4j-Efw6WZITMzxo1&index=5)
-
+6. TDD con Jest para la creación de la ruta DELETE [video #6](https://www.youtube.com/watch?v=hxU2_9xfSBc&list=UU0fQ577yKrm1s8tT67Afu_w&index=1)
 
 
  Errores:
